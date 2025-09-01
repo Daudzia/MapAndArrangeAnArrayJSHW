@@ -1,0 +1,39 @@
+<html>
+<head>
+  <title>Mapped Array Sorting</title>
+</head>
+<body>
+  <h2>Ascending and Descending for Mapped Numbers</h2>
+  <p>This activity demonstrates how to map an array using a multiplication function and sort the results in ascending or descending order.</p>
+
+  <p id="product_value"></p>
+
+  <button onclick="ascending()">Ascending</button>
+  <button onclick="descending()">Descending</button>
+
+  <script>
+    // Step 8: Create an array of numbers
+    var numbers = [25, 12, 19, 94];
+
+    // Step 9: Function to multiply each number by 50
+    function myFunction(num) {
+      return num * 50;
+    }
+
+    // Step 1: Map the array using the multiplication function
+    var newarray = numbers.map(myFunction);
+    document.getElementById("product_value").innerHTML = "The Mapped values are: " + newarray;
+
+    // Step 2: Define ascending and descending functions
+    function ascending() {
+      newarray.sort(function(a, b) { return a - b });
+      document.getElementById("product_value").innerHTML = "The ascending order of mapped values is: " + newarray;
+    }
+
+    function descending() {
+      newarray.sort(function(a, b) { return b - a });
+      document.getElementById("product_value").innerHTML = "The descending order of mapped values is: " + newarray;
+    }
+  </script>
+</body>
+</html>
